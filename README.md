@@ -3,7 +3,7 @@
 ###
 
 <p align="left">
-Backend developer space science enthusiast, passionate about building reliable, scalable, and well-designed software.
+Backend developer and space enthusiast, passionate about building reliable, scalable, and well-designed software.
 <br><br>
 I focus on backend development with Java and Spring Boot, while also enjoying the process of creating intuitive user interfaces and connecting them with robust backend systems.
 <br><br>

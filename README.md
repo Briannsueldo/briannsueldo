@@ -2,7 +2,13 @@
 
 ###
 
-<p align="left">Developer (and rocket enthusiast) building modern web applications with a focus on scalable backend architecture and intuitive user interfaces. I enjoy the challenge of connecting robust backend systems with modern, responsive frontends.<br><br>I'm passionate about solving real-world challenges through programming, combining technology with design, and continuously exploring new tools and technologies</p>
+<p align="left">
+Backend developer space science enthusiast, passionate about building reliable, scalable, and well-designed software.
+<br><br>
+I focus on backend development with Java and Spring Boot, while also enjoying the process of creating intuitive user interfaces and connecting them with robust backend systems.
+<br><br>
+I'm particularly interested in software architecture, and solving real-world problems through technology. Always learning, experimenting, and exploring the intersection of software engineering, data science, and space technology.
+</p>
 
 ###
 
@@ -24,7 +30,7 @@
 
 ###
 
-<h3 align="center">Frontend stack 🚀</h3>
+<h3 align="center">Backend stack 🚀</h3>
 
 ###
 
@@ -37,13 +43,6 @@
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"  />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="40" alt="firebase logo"  />
-</div>
-
-###
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Briannsueldo&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
 </div>
 
 ###
